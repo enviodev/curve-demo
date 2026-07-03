@@ -42,6 +42,24 @@ export function isStablecoin(chainId: number, address: string): boolean {
   return STABLECOINS[chainId]?.has(address.toLowerCase()) ?? false;
 }
 
+// Canonical USD-pegged stablecoin symbols, recognised on EVERY chain. The
+// address-based STABLECOINS list only covered mainnet/arbitrum, so on the L2s
+// the real USDC/USDT got a garbage swap-derived price (BSC USDC read $3,926,
+// polygon USDC $287,660) and every pool inherited that scale — while fantom/avax
+// had no anchor at all and read $0. Pinning these to $1 by symbol gives the
+// price graph correct anchors on all chains. Only rock-solid ~$1 tokens here —
+// NOT yield-bearing wrappers (scrvUSD / sfrxUSD / sDAI / sUSDe).
+export const STABLE_SYMBOLS: Set<string> = new Set([
+  "crvUSD", "USDC", "USDT", "DAI", "USDC.e", "USDbC", "USDT.e", "DAI.e",
+  "USDT0", "USD₮0", "FRAX", "frxUSD", "USDe", "GHO", "USDS", "LUSD", "TUSD",
+  "USDP", "PYUSD", "USD0", "sUSD", "RLUSD", "USDD", "USDL", "deUSD", "USDtb",
+  "MIM", "DOLA", "USDX", "USDa",
+]);
+
+export function isStableSymbol(symbol: string): boolean {
+  return STABLE_SYMBOLS.has(symbol);
+}
+
 // Tokens the swap-derived price graph mis-prices badly enough to inflate pool
 // TVL. We refuse to derive a price for them, refuse to price other tokens off
 // them, and count them as $0 in TVL (see pricing.ts). Addresses lower-cased for

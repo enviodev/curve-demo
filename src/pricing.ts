@@ -1,5 +1,5 @@
 import { BigDecimal, type Token, type Pool, type PoolPair } from "envio";
-import { isStablecoin, isBlacklisted, tokenId } from "./constants.js";
+import { isStablecoin, isStableSymbol, isBlacklisted, tokenId } from "./constants.js";
 
 // A precomputed $1 used for stablecoins. bignumber.js is immutable so we can
 // reuse a single instance.
@@ -27,7 +27,7 @@ export async function ensureToken(
   // crvUSD is Curve's own $1-pegged stablecoin and the borrowed asset for every
   // Lend / mint market; recognise it by symbol so it is priced $1 on every chain
   // (the per-chain address list can't keep up with bridged deployments).
-  const stable = isStablecoin(chainId, address) || symbol === "crvUSD";
+  const stable = isStablecoin(chainId, address) || isStableSymbol(symbol);
   const token: Token = {
     id,
     chainId,
