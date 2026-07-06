@@ -267,6 +267,7 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0x755d6688ad74661add2fb29212ef9153d40fca46", // 2BTC-f (Curve omits; inflated arb total)
       "0x050c24dbf1eec17babe5fc585f06116a259cc77a", // IBTC (Curve omits)
       "0xc15b9db0ee5b1b7fb8800a644457207f482e260d", // rtETH (dead — Curve $0.027, we $3488)
+      "0xc5d88a4408774e9e10fd50e9816da7287437af65", // fake USDT (18-dec) paired w/ Unitos in USDT.uni
     ].map((a) => a.toLowerCase()),
   ),
   // BNB Smart Chain (56) — curated junk Curve prices ~$0
@@ -307,6 +308,7 @@ export const BLACKLIST: Record<number, Set<string>> = {
     [
       "0xc31389794ffac23331e0d9f611b7953f90aa5fdc",
       "0xb42f7e18c347285ca1adbe5390dc2df3e694e749", // Unitos.net fake USDT (cross-chain)
+      "0xc5d88a4408774e9e10fd50e9816da7287437af65", // fake USDT (18-dec) — its $59.8M USDT.uni pool = base's 5x
     ].map((a) => a.toLowerCase()),
   ),
   // Avalanche (43114) — curated junk Curve prices ~$0
@@ -324,6 +326,7 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0xbec43dc6cedf0203dc59b12140a2a6e497474a0c", // SuperABTC (Curve omits)
       "0x78a94ad53520c42ba6e8fa8e6df0f465dae90de4", // asfrxETH (Curve omits)
       "0x3facf94d4242fd9526a6216ea9c10842bd1f307a", // BobrCRV (Curve omits)
+      "0xc5d88a4408774e9e10fd50e9816da7287437af65", // fake USDT (18-dec) paired w/ Unitos in USDT.uni
     ].map((a) => a.toLowerCase()),
   ),
 };

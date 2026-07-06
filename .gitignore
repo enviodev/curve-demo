@@ -39,3 +39,5 @@ build
 # local single-chain sync config (temp)
 config.mainnet.yaml
 config.l2.yaml
+config.test3.yaml
+config.base.yaml
