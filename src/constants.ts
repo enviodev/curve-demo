@@ -296,6 +296,11 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0xfbecfb7b87752aa28383a5ac1e9d9e05e0526017", // EMI (Curve $0.056, we $68.9k)
       "0x292e98e28def186273b907b6b80031888584bbb0", // cEUR (Curve omits, we $9.3k)
       "0x8df3aad3a84da6b69a4da8aec3ea40d9091b2ac4", // amWMATIC (Curve $0.074, we $6k)
+      // fake/test stablecoins pinned $1 in test pools stableDai + susdcmusdm (polygon 1.63x)
+      "0x6c39ac2c5b0e711fc77604dc14786ce9452a55a8", // fake USDT
+      "0xe3bde534c194e94e94fec250f05297bd17dfea89", // fake USDT
+      "0x18c72de2078def018332a9c9fcc16b6cecf5ede0", // fake USDC
+      "0x01d198ebe35e3895abe1076f7c561fcf87ba46de", // "Staging USDC for Test"
     ].map((a) => a.toLowerCase()),
   ),
   // Fantom (250) — curated junk Curve prices ~$0
