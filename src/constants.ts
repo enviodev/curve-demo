@@ -264,12 +264,16 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0xffaf4c3975e0f2871516081d48921376622f93f4",
       "0x422e3b839e0bcf7c9dbc7df39329e9380096149c",
       "0xb42f7e18c347285ca1adbe5390dc2df3e694e749", // Unitos.net fake USDT (cross-chain)
+      "0x755d6688ad74661add2fb29212ef9153d40fca46", // 2BTC-f (Curve omits; inflated arb total)
+      "0x050c24dbf1eec17babe5fc585f06116a259cc77a", // IBTC (Curve omits)
+      "0xc15b9db0ee5b1b7fb8800a644457207f482e260d", // rtETH (dead — Curve $0.027, we $3488)
     ].map((a) => a.toLowerCase()),
   ),
   // BNB Smart Chain (56) — curated junk Curve prices ~$0
   56: new Set(
     [
       "0xc9f5955f6da20e44a068f3d58fb2404f56f9a6f2",
+      "0x0e62d3be6a88301839755bbfbe76040f33395372", // "BTC" in $18.9M Uint-Key pool Curve omits
     ].map((a) => a.toLowerCase()),
   ),
   // Polygon (137) — curated junk Curve prices ~$0
@@ -284,6 +288,12 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0x3a58a54c066fdc0f2d55fc9c89f0415c92ebf3c4",
       "0xfff13f7df6db0811a45b162d5ca742f970888ee0", // JUSDC (wrapped-USDC junk, DERIVED $601)
       "0x5a5e9c6363a8b74c8216f542fb1fdfd0163a8825", // wUSDC (DERIVED $555 — $460B bogus pool)
+      "0x361a5a4993493ce00f61c32d4ecca5512b82ce90", // SDT (Curve $0.087, we $325k)
+      "0xf92e707841293c4b07fd96ae380cf431434fd809", // WLBTC (Curve omits)
+      "0x8a8a6569918d1770f6688a1cb2fdceda2769ad50", // BTC-C (Curve omits)
+      "0xfbecfb7b87752aa28383a5ac1e9d9e05e0526017", // EMI (Curve $0.056, we $68.9k)
+      "0x292e98e28def186273b907b6b80031888584bbb0", // cEUR (Curve omits, we $9.3k)
+      "0x8df3aad3a84da6b69a4da8aec3ea40d9091b2ac4", // amWMATIC (Curve $0.074, we $6k)
     ].map((a) => a.toLowerCase()),
   ),
   // Fantom (250) — curated junk Curve prices ~$0
@@ -306,10 +316,14 @@ export const BLACKLIST: Record<number, Set<string>> = {
       "0x5c49b268c9841aff1cc3b0a418ff5c3442ee3f3b",
     ].map((a) => a.toLowerCase()),
   ),
-  // Fraxtal (252) — Unitos.net fake USDT ($171M USDT.uni pool)
+  // Fraxtal (252) — Unitos.net fake USDT ($171M USDT.uni pool) + BTC/ETH pools Curve omits
   252: new Set(
     [
       "0xb42f7e18c347285ca1adbe5390dc2df3e694e749",
+      "0xfe2a4651b142b96eb6c6edff61c1333e0cab4bb0", // ABTC (Curve omits; inflated fraxtal total)
+      "0xbec43dc6cedf0203dc59b12140a2a6e497474a0c", // SuperABTC (Curve omits)
+      "0x78a94ad53520c42ba6e8fa8e6df0f465dae90de4", // asfrxETH (Curve omits)
+      "0x3facf94d4242fd9526a6216ea9c10842bd1f307a", // BobrCRV (Curve omits)
     ].map((a) => a.toLowerCase()),
   ),
 };
