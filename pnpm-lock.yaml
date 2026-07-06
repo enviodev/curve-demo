@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       envio:
-        specifier: 3.3.0-alpha.6
-        version: 3.3.0-alpha.6(react-dom@19.2.4(react@19.2.5))(typescript@5.9.3)
+        specifier: 3.3.0-alpha.7
+        version: 3.3.0-alpha.7(react-dom@19.2.4(react@19.2.5))(typescript@5.9.3)
       viem:
         specifier: ^2.47.6
         version: 2.47.6(typescript@5.9.3)
@@ -670,36 +670,36 @@ packages:
   end-of-stream@1.4.5:
     resolution: {integrity: sha512-ooEGc6HP26xXq/N+GCGOT0JKCLDGrq2bQUZrQ7gyrJiZANJ/8YDTxTpQBXGMn+WbIQXNVpyWymm7KYVICQnyOg==}
 
-  envio-darwin-arm64@3.3.0-alpha.6:
-    resolution: {integrity: sha512-IBF/wiexpx13qH42DkPzuEN4iQs3O+/NfW2h1WaYn4z21GMqVo7FM8UxDfWlKptBIFE6UajjjGZ/FCfnZ83g6A==}
+  envio-darwin-arm64@3.3.0-alpha.7:
+    resolution: {integrity: sha512-sC87kppIRHI1+YlXuVvJWvbld6NqlAEbctIZgtHnR0C4aB9SMhDz7/zKBkIlAvyj9wqf3CzEEJGM80jOVrls5Q==}
     cpu: [arm64]
     os: [darwin]
 
-  envio-darwin-x64@3.3.0-alpha.6:
-    resolution: {integrity: sha512-KaKg1pvzdRoq40BQwgzTsF1d4DaTwu53kqIH5mLiyIHmSNjXX1Ga0GAHo9gIminsMxY4anQlBBYzyOScbXAGzw==}
+  envio-darwin-x64@3.3.0-alpha.7:
+    resolution: {integrity: sha512-Y+NC+26U6h05ZqzKRnpViLsVVFsZeCUTZy4iVbP3XJf/lPYGup9E0ZkZgM6UWednRQZ5C6XGWHArzzY5hijf+Q==}
     cpu: [x64]
     os: [darwin]
 
-  envio-linux-arm64@3.3.0-alpha.6:
-    resolution: {integrity: sha512-Rn7wBsEvP/76Xepz7LCOypE/lZ89fR091zph/Z1DKSC2NIPF0EV0lDZEh9yQgFlk0owh8PS/pOqvzMGQgHHRrQ==}
+  envio-linux-arm64@3.3.0-alpha.7:
+    resolution: {integrity: sha512-w+izFX19PfSHqqpop70L7MsiO5kGnN3pgfPob0STUNZ6p/hHsFZqi5YOhIexDyUqQYoUwD+i6oflGN+HuDLmiw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  envio-linux-x64-musl@3.3.0-alpha.6:
-    resolution: {integrity: sha512-osaCN27yXhQPfBGyn4WDXksdYunTeFQiMaXly89ZxOJ96hbvAE40QiNNmnvODdMSJItSDBeR0SJnsMc3FWIFdA==}
+  envio-linux-x64-musl@3.3.0-alpha.7:
+    resolution: {integrity: sha512-GTBUPLsCQIjUYd8OZAe8zNrFys6oFTJbrHfT6qV+FIg6rqzKESCcRW75h/LARMezxGPk6f7H56V14Zjo7OwGCA==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  envio-linux-x64@3.3.0-alpha.6:
-    resolution: {integrity: sha512-iSF7IhvLpu8082pnW+gLHny0dqyHpBIyksghqya8W1pbo/aA5tIH5tWJUumBn/XFV8EW1VK551n89hkrmkb2eg==}
+  envio-linux-x64@3.3.0-alpha.7:
+    resolution: {integrity: sha512-IuNGO1BJm0W6szqIWXjYB/sLTkghNnbMCrhrQjljQZa4/jdyScENwkPJaHDrC+7OmsSIcAy5JhkCogtlbanrtw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  envio@3.3.0-alpha.6:
-    resolution: {integrity: sha512-K302y7xBMRnso1m0VEDFFzH14puKiYG4klDVbn9U1HuCP2BMYYTetQpvuMAalTNIJngynWnUAUmy3XrzchRAVQ==}
+  envio@3.3.0-alpha.7:
+    resolution: {integrity: sha512-G5hiSrAhPvN9HcwBif1v+s4jndKH9vaPgySzrK5od1i0kwbvbyIdqHieEHntosByU0y3oDtrT8EjDKyOHJ7V8g==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -2000,22 +2000,22 @@ snapshots:
     dependencies:
       once: 1.4.0
 
-  envio-darwin-arm64@3.3.0-alpha.6:
+  envio-darwin-arm64@3.3.0-alpha.7:
     optional: true
 
-  envio-darwin-x64@3.3.0-alpha.6:
+  envio-darwin-x64@3.3.0-alpha.7:
     optional: true
 
-  envio-linux-arm64@3.3.0-alpha.6:
+  envio-linux-arm64@3.3.0-alpha.7:
     optional: true
 
-  envio-linux-x64-musl@3.3.0-alpha.6:
+  envio-linux-x64-musl@3.3.0-alpha.7:
     optional: true
 
-  envio-linux-x64@3.3.0-alpha.6:
+  envio-linux-x64@3.3.0-alpha.7:
     optional: true
 
-  envio@3.3.0-alpha.6(react-dom@19.2.4(react@19.2.5))(typescript@5.9.3):
+  envio@3.3.0-alpha.7(react-dom@19.2.4(react@19.2.5))(typescript@5.9.3):
     dependencies:
       '@clickhouse/client': 1.17.0
       '@elastic/ecs-pino-format': 1.4.0
@@ -2045,11 +2045,11 @@ snapshots:
       viem: 2.54.0(typescript@5.9.3)
       yargs: 17.7.2
     optionalDependencies:
-      envio-darwin-arm64: 3.3.0-alpha.6
-      envio-darwin-x64: 3.3.0-alpha.6
-      envio-linux-arm64: 3.3.0-alpha.6
-      envio-linux-x64: 3.3.0-alpha.6
-      envio-linux-x64-musl: 3.3.0-alpha.6
+      envio-darwin-arm64: 3.3.0-alpha.7
+      envio-darwin-x64: 3.3.0-alpha.7
+      envio-linux-arm64: 3.3.0-alpha.7
+      envio-linux-x64: 3.3.0-alpha.7
+      envio-linux-x64-musl: 3.3.0-alpha.7
     transitivePeerDependencies:
       - '@types/react'
       - bufferutil

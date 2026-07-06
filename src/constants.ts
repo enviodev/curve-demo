@@ -274,7 +274,8 @@ export const BLACKLIST: Record<number, Set<string>> = {
   56: new Set(
     [
       "0xc9f5955f6da20e44a068f3d58fb2404f56f9a6f2",
-      "0x0e62d3be6a88301839755bbfbe76040f33395372", // "BTC" in $18.9M Uint-Key pool Curve omits
+      "0x0e62d3be6a88301839755bbfbe76040f33395372", // "BTC" in Uint-Key pool Curve omits
+      "0x558f3c06abed4ddd8b2ec92afafddfbe88c12fc4", // fake USDT (18-dec) paired w/ it — inflated pool to $8.9M (bsc 9.6x)
     ].map((a) => a.toLowerCase()),
   ),
   // Polygon (137) — curated junk Curve prices ~$0
