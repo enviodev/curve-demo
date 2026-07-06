@@ -403,6 +403,9 @@ chains:
           - 0xe61Fb97Ef6eBFBa12B36Ffd7be785c1F5A2DE66b
       - name: StableswapPool
       - name: LegacyStablePool
+      - name: LegacyTricryptoPool
+        address:
+          - 0x3a1659Ddcf2339Be3aeA159cA010979FB49155FF # crv3crypto (fUSDT/BTC/ETH)
       - name: MetapoolFactory
         address:
           - 0x686d67265703d1f124c45e33d47d794c566889ba
@@ -444,6 +447,12 @@ chains:
         address:
           - 0x7C2085419BE6a04f4ad88ea91bC9F5C6E6C463D8
       - name: StableswapPool
+        # Sonic NG pools the factory resolver missed — registered statically.
+        # (xCRV/xCRV2 excluded — cross-chain wrapped-CRV pools our graph misprices 14x.)
+        address:
+          - 0xD3Dc6b2c947F1BCa4D4a85114b34a71985606cd2 # 2CRV (USDT/USDC)
+          - 0xdA212dd27F531A9F888B7cdF31Ee3b5A4771793D # crvUSDUSDT
+          - 0xdb81ee19ea2E5E1acA04f55D9C6c4188C36a81Fe # dUSDfrxUSD
       - name: OneWayLendingFactory
         address:
           - 0x30D1859DaD5A52aE03B6e259d1b48c4b12933993

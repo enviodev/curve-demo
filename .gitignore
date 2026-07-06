@@ -41,3 +41,4 @@ config.mainnet.yaml
 config.l2.yaml
 config.test3.yaml
 config.base.yaml
+config.g3.yaml
