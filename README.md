@@ -48,12 +48,12 @@ Fraxtal, Sonic, Avalanche.
 **Postgres** serves the GraphQL API (via Hasura) at http://localhost:8080 and is
 the default backend.
 
-The indexer also supports an **optional ClickHouse dual-write** — a columnar
-store for heavy analytical queries — toggled via the `storage:` block in
-`config.yaml` (currently disabled). When enabled, every entity is written to both
-backends and `pnpm dev` auto-provisions ClickHouse as a local Docker container;
-for a managed instance set `ENVIO_CLICKHOUSE_HOST` / `_DATABASE` / `_USERNAME` /
-`_PASSWORD` in `.env`.
+The indexer also dual-writes every entity to **ClickHouse** — a columnar store
+for heavy analytical queries — toggled via the `storage:` block in `config.yaml`
+(currently enabled). Every entity is written to both backends; `pnpm dev`
+auto-provisions ClickHouse as a local Docker container, and for a managed
+instance set `ENVIO_CLICKHOUSE_HOST` / `_DATABASE` / `_USERNAME` / `_PASSWORD`
+in `.env`.
 
 ## Quick start
 
