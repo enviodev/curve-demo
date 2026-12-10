@@ -14,10 +14,10 @@
     "vitest": "4.0.18"
   },
   "dependencies": {
-    "envio": "3.3.0-alpha.7",
+    "envio": "3.20.0",
     "viem": "^2.47.6"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.15.0"
   }
 }
